@@ -261,6 +261,22 @@
       form.addEventListener("submit", handlePlanSubmit);
     }
 
+    const menuToggle = document.getElementById("menu-toggle");
+    const mobileNav = document.getElementById("mobile-nav");
+    if (menuToggle && mobileNav) {
+      menuToggle.addEventListener("click", function () {
+        const isOpen = !mobileNav.hidden;
+        mobileNav.hidden = isOpen;
+        menuToggle.setAttribute("aria-expanded", isOpen ? "false" : "true");
+      });
+      mobileNav.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+          mobileNav.hidden = true;
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    }
+
     const floatingWa = document.getElementById("floating-wa");
     const hero = document.querySelector(".hero");
     if (floatingWa && hero && "IntersectionObserver" in window) {

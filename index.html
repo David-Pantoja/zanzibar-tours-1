@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Hakuna Tours | Zanzibar Tours &amp; Tanzania Safaris with Yassir</title>
   <meta name="description" content="Book Zanzibar excursions and Tanzania mainland safaris directly with Yassir, an established local guide. Stone Town, Safari Blue, Mnemba Atoll, Jozani Forest, Spice Farms, and Safaris.">
   <meta name="theme-color" content="#0D4F55">
@@ -71,8 +71,25 @@
           <option value="de">DE · Deutsch</option>
           <option value="es">ES · Español</option>
         </select>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <line x1="3" y1="12" x2="21" y2="12"/>
+            <line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
       </div>
     </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#tours" data-i18n="nav_tours">Tours &amp; Safaris</a>
+        <a href="#about" data-i18n="nav_about">Meet Yassir</a>
+        <a href="#plan" data-i18n="nav_plan">Plan Your Trip</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </div>
+    </nav>
   </header>
 
   <main id="top">
