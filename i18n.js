@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Hakuna Tours - 6-Language Localization (EN, SW, FR, IT, DE, ES)
+   Zanzibar Special Tour - 6-Language Localization (EN, SW, FR, IT, DE, ES)
    Auto-detects browser language, supports ?lang=xx and localStorage
    ========================================================================== */
 
@@ -50,7 +50,7 @@ window.HAKUNA_TOURS_DATA = [
 
 window.HAKUNA_I18N = {
   en: {
-    meta_title: "Hakuna Tours | Zanzibar Tours & Tanzania Safaris with Yassir",
+    meta_title: "Zanzibar Special Tour | Zanzibar Tours & Tanzania Safaris with Yassir",
     meta_desc: "Book Zanzibar excursions and Tanzania mainland safaris directly with Yassir, an established local guide. Stone Town, Safari Blue, Mnemba Atoll, Jozani Forest, Spice Farms, and Safaris.",
     brand_sub: "Zanzibar & Tanzania",
     nav_tours: "Tours & Safaris",
@@ -110,12 +110,12 @@ window.HAKUNA_I18N = {
     label_selected: "Selected Tours",
     empty_selected: "No tours selected yet. Tap \"+ Add\" on any tour above, or ask Yassir for ideas.",
     btn_send_plan: "Send Trip Inquiry on WhatsApp",
-    footer_tagline: "Hakuna Tours. Local Zanzibar excursions and Tanzania mainland safaris with Yassir.",
-    wa_default: "Jambo Yassir! I found Hakuna Tours and would like to ask about Zanzibar tours and safaris.",
+    footer_tagline: "Zanzibar Special Tour. Local Zanzibar excursions and Tanzania mainland safaris with Yassir.",
+    wa_default: "Jambo Yassir! I found Zanzibar Special Tour and would like to ask about Zanzibar tours and safaris.",
     wa_tour_prefix: "Jambo Yassir! I am interested in: ",
     wa_tour_suffix: ". Could you share availability and details?",
     wa_transfer: "Jambo Yassir! I would like to arrange a private transfer in Zanzibar. Could you help?",
-    wa_plan_intro: "Jambo Yassir! I would like to ask about a trip with Hakuna Tours:",
+    wa_plan_intro: "Jambo Yassir! I would like to ask about a trip with Zanzibar Special Tour:",
     wa_plan_tours: "Tours of interest",
     wa_plan_dates: "Dates",
     wa_plan_guests: "Travelers",
@@ -156,7 +156,7 @@ window.HAKUNA_I18N = {
   },
 
   sw: {
-    meta_title: "Hakuna Tours | Ziara za Zanzibar na Safari za Tanzania na Yassir",
+    meta_title: "Zanzibar Special Tour | Ziara za Zanzibar na Safari za Tanzania na Yassir",
     meta_desc: "Panga ziara za Zanzibar na safari za Tanzania bara moja kwa moja na Yassir. Stone Town, Safari Blue, Mnemba, Jozani, Mashamba ya Viungo na Safari.",
     brand_sub: "Zanzibar & Tanzania",
     nav_tours: "Ziara & Safari",
@@ -216,12 +216,12 @@ window.HAKUNA_I18N = {
     label_selected: "Ziara Ulizochagua",
     empty_selected: "Bado hujachagua ziara. Bofya \"+ Chagua\" juu au muombe Yassir mapendekezo.",
     btn_send_plan: "Tuma Mpango kwa WhatsApp",
-    footer_tagline: "Hakuna Tours. Ziara za Zanzibar na safari za Tanzania bara na Yassir.",
-    wa_default: "Jambo Yassir! Nimeona Hakuna Tours na ningependa kuuliza kuhusu ziara za Zanzibar na safari.",
+    footer_tagline: "Zanzibar Special Tour. Ziara za Zanzibar na safari za Tanzania bara na Yassir.",
+    wa_default: "Jambo Yassir! Nimeona Zanzibar Special Tour na ningependa kuuliza kuhusu ziara za Zanzibar na safari.",
     wa_tour_prefix: "Jambo Yassir! Ninavutiwa na ziara ya: ",
     wa_tour_suffix: ". Je, unaweza kunipa maelezo zaidi?",
     wa_transfer: "Jambo Yassir! Ningependa kupanga usafiri binafsi Zanzibar.",
-    wa_plan_intro: "Jambo Yassir! Ningependa kuuliza kuhusu safari na Hakuna Tours:",
+    wa_plan_intro: "Jambo Yassir! Ningependa kuuliza kuhusu safari na Zanzibar Special Tour:",
     wa_plan_tours: "Ziara",
     wa_plan_dates: "Tarehe",
     wa_plan_guests: "Wageni",
@@ -262,7 +262,7 @@ window.HAKUNA_I18N = {
   },
 
   fr: {
-    meta_title: "Hakuna Tours | Excursions à Zanzibar & Safaris en Tanzanie avec Yassir",
+    meta_title: "Zanzibar Special Tour | Excursions à Zanzibar & Safaris en Tanzanie avec Yassir",
     meta_desc: "Réservez vos excursions à Zanzibar et safaris en Tanzanie directement avec Yassir, guide local. Stone Town, Safari Blue, Mnemba, Jozani, épices et safaris.",
     brand_sub: "Zanzibar & Tanzanie",
     nav_tours: "Excursions & Safaris",
@@ -322,12 +322,12 @@ window.HAKUNA_I18N = {
     label_selected: "Excursions choisies",
     empty_selected: "Aucune sélection pour le moment. Cliquez sur « + Ajouter » ci-dessus ou demandez conseil à Yassir.",
     btn_send_plan: "Envoyer ma demande sur WhatsApp",
-    footer_tagline: "Hakuna Tours. Excursions locales à Zanzibar et safaris en Tanzanie avec Yassir.",
-    wa_default: "Jambo Yassir ! J'ai vu Hakuna Tours et j'aimerais des infos sur vos excursions à Zanzibar et safaris.",
+    footer_tagline: "Zanzibar Special Tour. Excursions locales à Zanzibar et safaris en Tanzanie avec Yassir.",
+    wa_default: "Jambo Yassir ! J'ai vu Zanzibar Special Tour et j'aimerais des infos sur vos excursions à Zanzibar et safaris.",
     wa_tour_prefix: "Jambo Yassir ! Je suis intéressé(e) par : ",
     wa_tour_suffix: ". Pouvez-vous me partager les détails et disponibilités ?",
     wa_transfer: "Jambo Yassir ! Je souhaiterais organiser un transfert privé à Zanzibar.",
-    wa_plan_intro: "Jambo Yassir ! Je souhaite me renseigner pour un voyage avec Hakuna Tours :",
+    wa_plan_intro: "Jambo Yassir ! Je souhaite me renseigner pour un voyage avec Zanzibar Special Tour :",
     wa_plan_tours: "Excursions",
     wa_plan_dates: "Dates",
     wa_plan_guests: "Voyageurs",
@@ -368,7 +368,7 @@ window.HAKUNA_I18N = {
   },
 
   it: {
-    meta_title: "Hakuna Tours | Escursioni a Zanzibar e Safari in Tanzania con Yassir",
+    meta_title: "Zanzibar Special Tour | Escursioni a Zanzibar e Safari in Tanzania con Yassir",
     meta_desc: "Organizza escursioni a Zanzibar e safari in Tanzania direttamente con Yassir, guida locale. Stone Town, Safari Blue, Mnemba, Jozani, spezie e safari.",
     brand_sub: "Zanzibar & Tanzania",
     nav_tours: "Tour & Safari",
@@ -428,12 +428,12 @@ window.HAKUNA_I18N = {
     label_selected: "Tour Selezionati",
     empty_selected: "Nessun tour selezionato. Clicca \"+ Aggiungi\" sopra oppure chiedi idee a Yassir.",
     btn_send_plan: "Invia Richiesta su WhatsApp",
-    footer_tagline: "Hakuna Tours. Escursioni locali a Zanzibar e safari in Tanzania con Yassir.",
-    wa_default: "Jambo Yassir! Ho trovato Hakuna Tours e vorrei informazioni su escursioni a Zanzibar e safari.",
+    footer_tagline: "Zanzibar Special Tour. Escursioni locali a Zanzibar e safari in Tanzania con Yassir.",
+    wa_default: "Jambo Yassir! Ho trovato Zanzibar Special Tour e vorrei informazioni su escursioni a Zanzibar e safari.",
     wa_tour_prefix: "Jambo Yassir! Mi interessa: ",
     wa_tour_suffix: ". Puoi condividere disponibilità e dettagli?",
     wa_transfer: "Jambo Yassir! Vorrei organizzare un transfer privato a Zanzibar.",
-    wa_plan_intro: "Jambo Yassir! Vorrei chiedere informazioni per un viaggio con Hakuna Tours:",
+    wa_plan_intro: "Jambo Yassir! Vorrei chiedere informazioni per un viaggio con Zanzibar Special Tour:",
     wa_plan_tours: "Tour scelti",
     wa_plan_dates: "Date",
     wa_plan_guests: "Persone",
@@ -474,7 +474,7 @@ window.HAKUNA_I18N = {
   },
 
   de: {
-    meta_title: "Hakuna Tours | Sansibar Touren & Tansania Safaris mit Yassir",
+    meta_title: "Zanzibar Special Tour | Sansibar Touren & Tansania Safaris mit Yassir",
     meta_desc: "Buche Sansibar-Ausflüge und Tansania-Safaris direkt bei Yassir, deinem lokalen Guide. Stone Town, Safari Blue, Mnemba, Jozani, Gewürzfarm und Safaris.",
     brand_sub: "Sansibar & Tansania",
     nav_tours: "Touren & Safaris",
@@ -534,12 +534,12 @@ window.HAKUNA_I18N = {
     label_selected: "Ausgewählte Touren",
     empty_selected: "Noch nichts ausgewählt. Tippe oben auf „+ Merken“ oder frage Yassir nach Ideen.",
     btn_send_plan: "Anfrage per WhatsApp senden",
-    footer_tagline: "Hakuna Tours. Lokale Sansibar-Ausflüge und Tansania-Safaris mit Yassir.",
-    wa_default: "Jambo Yassir! Ich habe Hakuna Tours gefunden und möchte nach Sansibar-Touren und Safaris fragen.",
+    footer_tagline: "Zanzibar Special Tour. Lokale Sansibar-Ausflüge und Tansania-Safaris mit Yassir.",
+    wa_default: "Jambo Yassir! Ich habe Zanzibar Special Tour gefunden und möchte nach Sansibar-Touren und Safaris fragen.",
     wa_tour_prefix: "Jambo Yassir! Ich interessiere mich für: ",
     wa_tour_suffix: ". Könntest du mir Verfügbarkeit und Details nennen?",
     wa_transfer: "Jambo Yassir! Ich möchte gerne einen privaten Transfer auf Sansibar buchen.",
-    wa_plan_intro: "Jambo Yassir! Ich möchte nach einer Reise mit Hakuna Tours fragen:",
+    wa_plan_intro: "Jambo Yassir! Ich möchte nach einer Reise mit Zanzibar Special Tour fragen:",
     wa_plan_tours: "Touren",
     wa_plan_dates: "Zeitraum",
     wa_plan_guests: "Reisende",
@@ -580,7 +580,7 @@ window.HAKUNA_I18N = {
   },
 
   es: {
-    meta_title: "Hakuna Tours | Excursiones en Zanzíbar y Safaris en Tanzania con Yassir",
+    meta_title: "Zanzibar Special Tour | Excursiones en Zanzíbar y Safaris en Tanzania con Yassir",
     meta_desc: "Reserva excursiones en Zanzíbar y safaris en Tanzania directamente con Yassir, guía local. Stone Town, Safari Blue, Mnemba, Jozani, especias y safaris.",
     brand_sub: "Zanzíbar & Tanzania",
     nav_tours: "Tours y Safaris",
@@ -640,12 +640,12 @@ window.HAKUNA_I18N = {
     label_selected: "Tours Seleccionados",
     empty_selected: "Aún no elegiste tours. Pulsa \"+ Añadir\" arriba o pide ideas a Yassir.",
     btn_send_plan: "Enviar Consulta por WhatsApp",
-    footer_tagline: "Hakuna Tours. Excursiones locales en Zanzíbar y safaris en Tanzania con Yassir.",
-    wa_default: "¡Jambo Yassir! Encontré Hakuna Tours y me gustaría consultar por excursiones en Zanzíbar y safaris.",
+    footer_tagline: "Zanzibar Special Tour. Excursiones locales en Zanzíbar y safaris en Tanzania con Yassir.",
+    wa_default: "¡Jambo Yassir! Encontré Zanzibar Special Tour y me gustaría consultar por excursiones en Zanzíbar y safaris.",
     wa_tour_prefix: "¡Jambo Yassir! Me interesa: ",
     wa_tour_suffix: ". ¿Podrías compartir disponibilidad y detalles?",
     wa_transfer: "¡Jambo Yassir! Me gustaría coordinar un traslado privado en Zanzíbar.",
-    wa_plan_intro: "¡Jambo Yassir! Me gustaría consultar por un viaje con Hakuna Tours:",
+    wa_plan_intro: "¡Jambo Yassir! Me gustaría consultar por un viaje con Zanzibar Special Tour:",
     wa_plan_tours: "Tours",
     wa_plan_dates: "Fechas",
     wa_plan_guests: "Viajeros",

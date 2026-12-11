@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Hakuna Tours - Ultra-lightweight Coastal Editorial CSS
+   Zanzibar Special Tour - Ultra-lightweight Coastal Editorial CSS
    Zero external font dependencies; optimized for fast 2G/3G mobile networks
    ========================================================================== */
 
@@ -121,7 +121,8 @@ button, input, select {
   gap: 0.55rem;
   font-family: var(--font-serif);
   font-weight: 700;
-  font-size: 1.15rem;
+  font-size: 1.05rem;
+  line-height: 1.2;
   color: var(--teal);
   letter-spacing: -0.01em;
 }

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Hakuna Tours - Lightweight Static App Logic
+   Zanzibar Special Tour - Lightweight Static App Logic
    Zero dependencies · Fast on 2G/3G · Localized WhatsApp Trip Builder
    ========================================================================== */
 (function () {
